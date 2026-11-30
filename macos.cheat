@@ -1,0 +1,16 @@
+% macOS
+
+# Open passed directories (or $PWD by default) in Finder
+ofd
+
+# Return the path of the frontmost Finder window
+pfd
+
+# Return the current Finder selection
+pfs
+
+# cd to the current Finder directory
+cdf
+
+# Get the current IP address
+ipconfig getifaddr en0
